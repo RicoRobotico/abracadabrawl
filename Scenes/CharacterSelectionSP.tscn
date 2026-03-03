@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3 uid="uid://bgt4kb1iiyc14"]
+
+[ext_resource type="Texture2D" uid="uid://c4h5arpsgyaym" path="res://Sprites/fundo1.png" id="1_wnbgs"]
+[ext_resource type="FontFile" uid="uid://drjnssbj8rxs4" path="res://Fonts/firestor/Firestor.ttf" id="2_86pgm"]
+
+[sub_resource type="Theme" id="Theme_r4bf1"]
+default_font = ExtResource("2_86pgm")
+default_font_size = 100
+
+[sub_resource type="Theme" id="Theme_86pgm"]
+default_font = ExtResource("2_86pgm")
+default_font_size = 40
+
+[node name="CharacterSelectionSP" type="Node2D"]
+
+[node name="Fundo1" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(604.99994, 329.5)
+scale = Vector2(40.812496, 21.34375)
+texture = ExtResource("1_wnbgs")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 8.0
+offset_top = -9.0
+offset_right = 952.0
+offset_bottom = 136.0
+theme = SubResource("Theme_r4bf1")
+theme_override_colors/font_color = Color(0.8785995, 0.8770657, 1.92523e-06, 1)
+text = "Select your Character"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 781.0
+offset_top = 6.0
+offset_right = 950.0
+offset_bottom = 53.0
+theme = SubResource("Theme_86pgm")
+text = "Singleplayer"

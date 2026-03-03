@@ -1,0 +1,428 @@
+[gd_scene load_steps=51 format=3 uid="uid://cuya4oetx4v7e"]
+
+[ext_resource type="Script" uid="uid://bimn53mbded8q" path="res://Scripts/character_selection_mp.gd" id="1_v72k8"]
+[ext_resource type="Texture2D" uid="uid://c4h5arpsgyaym" path="res://Sprites/fundo1.png" id="2_npi0q"]
+[ext_resource type="Texture2D" uid="uid://c4yqibpd7ionv" path="res://Sprites/Fundo2.png" id="3_c07kh"]
+[ext_resource type="FontFile" uid="uid://drjnssbj8rxs4" path="res://Fonts/firestor/Firestor.ttf" id="4_j0p2o"]
+[ext_resource type="FontFile" uid="uid://cgv57wyria53p" path="res://Fonts/DefaultSans-Regular.ttf" id="5_4giwe"]
+[ext_resource type="Texture2D" uid="uid://c84layydn0b8e" path="res://Sprites/CharacterSelection/SCdachild-1.png.png" id="6_jcvua"]
+[ext_resource type="Texture2D" uid="uid://cn76sfy7a53lq" path="res://Sprites/CharacterSelection/SCdachild-2.png.png" id="7_n3y6m"]
+[ext_resource type="Texture2D" uid="uid://bess3f7p775mx" path="res://Sprites/CharacterSelection/SCdumpling-1.png-1.png.png" id="8_c07kh"]
+[ext_resource type="Texture2D" uid="uid://dkj1maxk77drv" path="res://Sprites/CharacterSelection/BarrinhaStatus.png" id="9_56qpl"]
+[ext_resource type="Texture2D" uid="uid://sp252sa1ba1d" path="res://Sprites/CharacterSelection/BotaoVoltar-1.png.png" id="10_1r43g"]
+[ext_resource type="Texture2D" uid="uid://by5brudc4w6kd" path="res://Sprites/CharacterSelection/BotaoVoltar-2.png.png" id="11_v13r5"]
+[ext_resource type="Texture2D" uid="uid://bkojfq7aq3wcs" path="res://Sprites/CharacterSelection/SCdumpling-2.png" id="12_1r43g"]
+[ext_resource type="Script" uid="uid://cwlne4qbodqde" path="res://Scenes/botaoVoltar.gd" id="12_71al0"]
+[ext_resource type="Texture2D" uid="uid://ccqwagxkr0pbu" path="res://Sprites/CharacterSelection/SCdjoverkill-1.png" id="12_v3t2k"]
+[ext_resource type="Texture2D" uid="uid://ch41aje5lbejo" path="res://Sprites/CharacterSelection/SChonoredcommando-1.png" id="13_1r43g"]
+[ext_resource type="Texture2D" uid="uid://bf85o0yiodkju" path="res://Sprites/CharacterSelection/SCdummymk1-1.png.png" id="13_3yfmi"]
+[ext_resource type="Texture2D" uid="uid://bwvcuvosj88bn" path="res://Sprites/CharacterSelection/SCdjoverkill-2.png" id="13_gswby"]
+[ext_resource type="Texture2D" uid="uid://b3hshcr4iu72l" path="res://Sprites/CharacterSelection/SCoddsbreaker-1.png" id="13_pmmft"]
+[ext_resource type="Texture2D" uid="uid://l0l0ge8tw1y3" path="res://Sprites/CharacterSelection/SCdummymk1-2.png.png" id="14_00ou0"]
+[ext_resource type="Texture2D" uid="uid://c7j0hkay4hn8d" path="res://Sprites/CharacterSelection/SCoddsbreaker-2.png" id="14_56qpl"]
+[ext_resource type="Texture2D" uid="uid://m8jn4efdt405" path="res://Sprites/CharacterSelection/SCtrashman-1.png.png" id="14_c07kh"]
+[ext_resource type="Texture2D" uid="uid://dph6ux8weydo" path="res://Sprites/CharacterSelection/SChonoredcommando-2.png" id="14_v13r5"]
+[ext_resource type="Texture2D" uid="uid://dwxlkf772b8bg" path="res://Sprites/CharacterSelection/SCtrashman-2.png" id="15_j0p2o"]
+[ext_resource type="Texture2D" uid="uid://b360o72i7oeyg" path="res://Sprites/CharacterSelection/BarrinhaStatusNule.png" id="18_1r43g"]
+[ext_resource type="Texture2D" uid="uid://dvto2mkx62mtr" path="res://Sprites/CharacterSelection/SCvengefulvampire-1.png" id="19_71al0"]
+[ext_resource type="Texture2D" uid="uid://dp6ybvcc2md4m" path="res://Sprites/CharacterSelection/BarrinhaStatusRandom.png.png" id="19_v13r5"]
+[ext_resource type="Texture2D" uid="uid://cet4t8rt5ubsp" path="res://Sprites/CharacterSelection/SCinkaos-1.png" id="20_6rtih"]
+[ext_resource type="Texture2D" uid="uid://crbr251gs3rhr" path="res://Sprites/CharacterSelection/SCvengefulvampire-2.png" id="20_f82i3"]
+[ext_resource type="Texture2D" uid="uid://dkf0a3jtpeenv" path="res://Sprites/CharacterSelection/SCinkaos-2.png" id="21_2l85p"]
+[ext_resource type="Texture2D" uid="uid://mso7slgbac2e" path="res://Sprites/CharacterSelection/SCculinaryreaper-1.png" id="24_ydfet"]
+[ext_resource type="Texture2D" uid="uid://s2y5fm6xupbs" path="res://Sprites/CharacterSelection/SCculinaryreaper-2.png" id="25_8hymn"]
+[ext_resource type="Texture2D" uid="uid://cgb7lcvgfmw25" path="res://Sprites/CharacterSelection/SCrichrobot-1.png.png" id="26_54tlb"]
+[ext_resource type="Texture2D" uid="uid://besy6l68maibt" path="res://Sprites/CharacterSelection/SCrichrobot-2.png.png" id="27_nng5e"]
+
+[sub_resource type="Theme" id="Theme_fo0oj"]
+default_font = ExtResource("4_j0p2o")
+default_font_size = 40
+
+[sub_resource type="Theme" id="Theme_lhxne"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 50
+
+[sub_resource type="Theme" id="Theme_87e7i"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 41
+
+[sub_resource type="Theme" id="Theme_sj5e8"]
+default_font = ExtResource("4_j0p2o")
+default_font_size = 100
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhxne"]
+atlas = ExtResource("9_56qpl")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q1u0t"]
+atlas = ExtResource("9_56qpl")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aubf5"]
+atlas = ExtResource("9_56qpl")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m7oai"]
+atlas = ExtResource("9_56qpl")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xv17q"]
+atlas = ExtResource("9_56qpl")
+region = Rect2(0, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f67fy"]
+atlas = ExtResource("9_56qpl")
+region = Rect2(64, 128, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1etbn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhxne")
+}],
+"loop": true,
+"name": &"1_6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q1u0t")
+}],
+"loop": true,
+"name": &"2_6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aubf5")
+}],
+"loop": true,
+"name": &"3_6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m7oai")
+}],
+"loop": true,
+"name": &"4_6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xv17q")
+}],
+"loop": true,
+"name": &"5_6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f67fy")
+}],
+"loop": true,
+"name": &"6_6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_1r43g")
+}],
+"loop": true,
+"name": &"Nule",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_v13r5")
+}],
+"loop": true,
+"name": &"random",
+"speed": 5.0
+}]
+
+[sub_resource type="Theme" id="Theme_rarle"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 27
+
+[sub_resource type="Theme" id="Theme_bjs2v"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 20
+
+[sub_resource type="Theme" id="Theme_nb3sy"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 20
+
+[sub_resource type="Theme" id="Theme_72g0r"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 15
+
+[sub_resource type="Theme" id="Theme_uti7e"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 15
+
+[sub_resource type="Theme" id="Theme_lcb76"]
+default_font = ExtResource("5_4giwe")
+default_font_size = 17
+
+[node name="CharacterSelectionMP1v1P1" type="Node2D"]
+script = ExtResource("1_v72k8")
+
+[node name="Fundo1" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(325.99997, 452)
+scale = Vector2(40.812496, 21.34375)
+texture = ExtResource("2_npi0q")
+offset = Vector2(6.3705983, -5.7628117)
+
+[node name="gamemode" type="Label" parent="."]
+offset_left = 781.0
+offset_top = 6.0
+offset_right = 1030.0
+offset_bottom = 53.0
+theme = SubResource("Theme_fo0oj")
+text = "Multiplayer (Local)"
+
+[node name="NameLabel" type="Label" parent="."]
+offset_left = 268.0
+offset_top = 101.0
+offset_right = 776.0
+offset_bottom = 152.0
+theme = SubResource("Theme_lhxne")
+text = "Choose any Character"
+horizontal_alignment = 1
+
+[node name="player1" type="Label" parent="."]
+offset_left = 431.0
+offset_top = 169.0
+offset_right = 604.0
+offset_bottom = 211.0
+theme = SubResource("Theme_87e7i")
+text = "PLAYER 1"
+
+[node name="titulo" type="Label" parent="."]
+offset_left = 8.0
+offset_top = -9.0
+offset_right = 952.0
+offset_bottom = 136.0
+theme = SubResource("Theme_sj5e8")
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "Select your Character"
+
+[node name="botaoVoltar" type="TextureButton" parent="."]
+offset_left = 31.0
+offset_top = 102.0
+offset_right = 95.0
+offset_bottom = 166.0
+texture_normal = ExtResource("10_1r43g")
+texture_pressed = ExtResource("11_v13r5")
+texture_hover = ExtResource("11_v13r5")
+script = ExtResource("12_71al0")
+
+[node name="CULINARYREAPER" type="TextureButton" parent="."]
+offset_left = 770.0
+offset_top = 234.0
+offset_right = 898.0
+offset_bottom = 362.0
+texture_normal = ExtResource("24_ydfet")
+texture_pressed = ExtResource("25_8hymn")
+texture_hover = ExtResource("25_8hymn")
+
+[node name="DACHILD" type="TextureButton" parent="."]
+offset_left = 2.0
+offset_top = 234.0
+offset_right = 130.0
+offset_bottom = 362.0
+texture_normal = ExtResource("6_jcvua")
+texture_hover = ExtResource("7_n3y6m")
+texture_disabled = ExtResource("7_n3y6m")
+
+[node name="DJOVERKILL" type="TextureButton" parent="."]
+offset_left = 258.0
+offset_top = 362.0
+offset_right = 386.0
+offset_bottom = 490.0
+texture_normal = ExtResource("12_v3t2k")
+texture_pressed = ExtResource("13_gswby")
+texture_hover = ExtResource("13_gswby")
+
+[node name="DUMMYMK1" type="TextureButton" parent="."]
+offset_left = 130.0
+offset_top = 362.0
+offset_right = 258.0
+offset_bottom = 490.0
+texture_normal = ExtResource("13_3yfmi")
+texture_pressed = ExtResource("14_00ou0")
+texture_hover = ExtResource("14_00ou0")
+
+[node name="DUMPLING" type="TextureButton" parent="."]
+offset_left = 130.0
+offset_top = 234.0
+offset_right = 258.0
+offset_bottom = 362.0
+texture_normal = ExtResource("8_c07kh")
+texture_pressed = ExtResource("12_1r43g")
+texture_hover = ExtResource("12_1r43g")
+
+[node name="HONOREDCOMMANDO" type="TextureButton" parent="."]
+offset_left = 514.0
+offset_top = 234.0
+offset_right = 642.0
+offset_bottom = 362.0
+texture_normal = ExtResource("13_1r43g")
+texture_pressed = ExtResource("14_v13r5")
+texture_hover = ExtResource("14_v13r5")
+
+[node name="INKAOS" type="TextureButton" parent="."]
+offset_left = 386.0
+offset_top = 362.0
+offset_right = 514.0
+offset_bottom = 490.0
+texture_normal = ExtResource("20_6rtih")
+texture_pressed = ExtResource("21_2l85p")
+texture_hover = ExtResource("21_2l85p")
+
+[node name="ODDSBREAKER" type="TextureButton" parent="."]
+offset_left = 386.0
+offset_top = 234.0
+offset_right = 514.0
+offset_bottom = 362.0
+texture_normal = ExtResource("13_pmmft")
+texture_pressed = ExtResource("14_56qpl")
+texture_hover = ExtResource("14_56qpl")
+
+[node name="RICHROBOT" type="TextureButton" parent="."]
+offset_left = 2.0
+offset_top = 362.0
+offset_right = 130.0
+offset_bottom = 490.0
+texture_normal = ExtResource("26_54tlb")
+texture_pressed = ExtResource("27_nng5e")
+texture_hover = ExtResource("27_nng5e")
+
+[node name="TRASHMAN" type="TextureButton" parent="."]
+offset_left = 258.0
+offset_top = 234.0
+offset_right = 386.0
+offset_bottom = 362.0
+texture_normal = ExtResource("14_c07kh")
+texture_pressed = ExtResource("15_j0p2o")
+texture_hover = ExtResource("15_j0p2o")
+
+[node name="VENGEFULVAMPIRE" type="TextureButton" parent="."]
+offset_left = 642.0
+offset_top = 234.0
+offset_right = 770.0
+offset_bottom = 362.0
+texture_normal = ExtResource("19_71al0")
+texture_pressed = ExtResource("20_f82i3")
+texture_hover = ExtResource("20_f82i3")
+
+[node name="Fundo2" type="Sprite2D" parent="."]
+position = Vector2(1030.5, 361)
+scale = Vector2(2.0703123, 4.71875)
+texture = ExtResource("3_c07kh")
+
+[node name="StatusForcaSpr" type="AnimatedSprite2D" parent="."]
+position = Vector2(1025, 176.99998)
+scale = Vector2(2.481821, 2.481821)
+sprite_frames = SubResource("SpriteFrames_1etbn")
+animation = &"Nule"
+autoplay = "Nule"
+
+[node name="StatusVelSpr" type="AnimatedSprite2D" parent="."]
+position = Vector2(1024, 274.00003)
+scale = Vector2(2.482, 2.482)
+sprite_frames = SubResource("SpriteFrames_1etbn")
+animation = &"Nule"
+autoplay = "Nule"
+
+[node name="StatusManaSpr" type="AnimatedSprite2D" parent="."]
+position = Vector2(1025.0372, 373.96274)
+scale = Vector2(2.5613363, 2.5613363)
+sprite_frames = SubResource("SpriteFrames_1etbn")
+animation = &"Nule"
+autoplay = "Nule"
+
+[node name="StatusReloadSpeedSpr" type="AnimatedSprite2D" parent="."]
+position = Vector2(1026.1221, 468.8781)
+scale = Vector2(2.621188, 2.621188)
+sprite_frames = SubResource("SpriteFrames_1etbn")
+animation = &"Nule"
+autoplay = "Nule"
+
+[node name="StatusTamanhoSpr" type="AnimatedSprite2D" parent="."]
+position = Vector2(1027.0259, 567.9739)
+scale = Vector2(2.7179377, 2.7179377)
+sprite_frames = SubResource("SpriteFrames_1etbn")
+animation = &"Nule"
+autoplay = "Nule"
+
+[node name="STATUS" type="Label" parent="."]
+offset_left = 918.0
+offset_top = 66.0
+offset_right = 1011.0
+offset_bottom = 94.0
+theme = SubResource("Theme_rarle")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "STATUS"
+
+[node name="Strenght" type="Label" parent="."]
+offset_left = 1038.0
+offset_top = 115.0
+offset_right = 1117.0
+offset_bottom = 160.0
+theme = SubResource("Theme_bjs2v")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Strength
+"
+
+[node name="Velocity" type="Label" parent="."]
+offset_left = 1043.0
+offset_top = 213.0
+offset_right = 1116.0
+offset_bottom = 236.0
+theme = SubResource("Theme_nb3sy")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Velocity"
+
+[node name="Mana" type="Label" parent="."]
+offset_left = 1030.0
+offset_top = 313.0
+offset_right = 1184.0
+offset_bottom = 336.0
+theme = SubResource("Theme_72g0r")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Mana (Spell Size)"
+
+[node name="Rel_Speed" type="Label" parent="."]
+offset_left = 1037.0
+offset_top = 404.0
+offset_right = 1164.0
+offset_bottom = 427.0
+theme = SubResource("Theme_uti7e")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Reload Speed"
+
+[node name="Size" type="Label" parent="."]
+offset_left = 1031.0
+offset_top = 509.0
+offset_right = 1164.0
+offset_bottom = 532.0
+theme = SubResource("Theme_lcb76")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Character Size"
+
+[connection signal="pressed" from="botaoVoltar" to="." method="_on_botao_voltar_pressed"]
+[connection signal="mouse_entered" from="CULINARYREAPER" to="." method="_on_culinaryreaper_mouse_entered"]
+[connection signal="mouse_entered" from="DACHILD" to="." method="_on_dachild_mouse_entered"]
+[connection signal="mouse_exited" from="DACHILD" to="." method="_on_dachild_mouse_exited"]
+[connection signal="mouse_entered" from="DJOVERKILL" to="." method="_on_djoverkill_mouse_entered"]
+[connection signal="mouse_entered" from="DUMMYMK1" to="." method="_on_dummymk_1_mouse_entered"]
+[connection signal="mouse_entered" from="DUMPLING" to="." method="_on_dumpling_mouse_entered"]
+[connection signal="mouse_entered" from="HONOREDCOMMANDO" to="." method="_on_honoredcommando_mouse_entered"]
+[connection signal="mouse_entered" from="INKAOS" to="." method="_on_inkaos_mouse_entered"]
+[connection signal="mouse_entered" from="ODDSBREAKER" to="." method="_on_oddsbreaker_mouse_entered"]
+[connection signal="mouse_entered" from="RICHROBOT" to="." method="_on_richrobot_mouse_entered"]
+[connection signal="mouse_entered" from="TRASHMAN" to="." method="_on_trashman_mouse_entered"]
+[connection signal="mouse_entered" from="VENGEFULVAMPIRE" to="." method="_on_vengefulvampire_mouse_entered"]

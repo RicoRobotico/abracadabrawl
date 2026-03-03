@@ -1,0 +1,114 @@
+[gd_scene load_steps=9 format=3 uid="uid://bx0xgxdxrkwco"]
+
+[ext_resource type="Script" uid="uid://ce1dkwm3rs82i" path="res://Scripts/multiplayer_mode_selection.gd" id="1_7rvfl"]
+[ext_resource type="Texture2D" uid="uid://c4h5arpsgyaym" path="res://Sprites/fundo1.png" id="2_n6f0y"]
+[ext_resource type="Texture2D" uid="uid://sp252sa1ba1d" path="res://Sprites/CharacterSelection/BotaoVoltar-1.png.png" id="3_hq6j4"]
+[ext_resource type="Texture2D" uid="uid://by5brudc4w6kd" path="res://Sprites/CharacterSelection/BotaoVoltar-2.png.png" id="4_i8yeb"]
+[ext_resource type="Script" uid="uid://cwlne4qbodqde" path="res://Scenes/botaoVoltar.gd" id="5_au1xb"]
+[ext_resource type="FontFile" uid="uid://drjnssbj8rxs4" path="res://Fonts/firestor/Firestor.ttf" id="6_useqt"]
+
+[sub_resource type="Theme" id="Theme_7rvfl"]
+default_font = ExtResource("6_useqt")
+default_font_size = 100
+
+[sub_resource type="Theme" id="Theme_ky1hv"]
+default_font = ExtResource("6_useqt")
+default_font_size = 50
+
+[node name="MultiplayerModeSelection" type="Node2D"]
+script = ExtResource("1_7rvfl")
+
+[node name="Layout" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Fundo1" type="Sprite2D" parent="Layout"]
+z_index = -10
+position = Vector2(592, 324.5)
+scale = Vector2(39.437504, 21.84375)
+texture = ExtResource("2_n6f0y")
+
+[node name="botaoVoltar" type="TextureButton" parent="Layout"]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 102.0
+offset_right = 95.0
+offset_bottom = 166.0
+texture_normal = ExtResource("3_hq6j4")
+texture_pressed = ExtResource("4_i8yeb")
+texture_hover = ExtResource("4_i8yeb")
+script = ExtResource("5_au1xb")
+
+[node name="titulo" type="Label" parent="Layout"]
+layout_mode = 0
+offset_left = 263.0
+offset_top = 28.0
+offset_right = 888.0
+offset_bottom = 265.0
+theme = SubResource("Theme_7rvfl")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "     MULTIPLAYER
+(SELECT GAMEMODE)"
+
+[node name="BotoesModos" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="1v1" type="Button" parent="BotoesModos"]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 319.0
+offset_right = 327.87738
+offset_bottom = 386.0
+theme = SubResource("Theme_ky1hv")
+theme_override_colors/font_color = Color(0.8814024, 0.92502564, 0, 1)
+text = "1v1"
+
+[node name="2v2" type="Button" parent="BotoesModos"]
+layout_mode = 0
+offset_left = 517.0
+offset_top = 317.0
+offset_right = 655.8774
+offset_bottom = 384.0
+theme = SubResource("Theme_ky1hv")
+theme_override_colors/font_color = Color(0.8814024, 0.92502564, 0, 1)
+text = "2v2
+"
+
+[node name="3v3" type="Button" parent="BotoesModos"]
+layout_mode = 0
+offset_left = 814.0
+offset_top = 316.0
+offset_right = 952.8774
+offset_bottom = 383.0
+theme = SubResource("Theme_ky1hv")
+theme_override_colors/font_color = Color(0.8814024, 0.92502564, 0, 1)
+text = "3v3"
+
+[node name="4v4" type="Button" parent="BotoesModos"]
+layout_mode = 0
+offset_left = 350.0
+offset_top = 465.0
+offset_right = 488.87738
+offset_bottom = 532.0
+theme = SubResource("Theme_ky1hv")
+theme_override_colors/font_color = Color(0.8814024, 0.92502564, 0, 1)
+text = "4v4"
+
+[node name="5v5" type="Button" parent="BotoesModos"]
+layout_mode = 0
+offset_left = 682.0
+offset_top = 461.0
+offset_right = 820.8774
+offset_bottom = 528.0
+theme = SubResource("Theme_ky1hv")
+theme_override_colors/font_color = Color(0.8814024, 0.92502564, 0, 1)
+text = "5v5
+"
+
+[connection signal="pressed" from="Layout/botaoVoltar" to="." method="_on_botao_voltar_pressed"]
+[connection signal="pressed" from="BotoesModos/1v1" to="." method="_on_v_1_pressed"]

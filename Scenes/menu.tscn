@@ -1,0 +1,144 @@
+[gd_scene load_steps=11 format=3 uid="uid://c28b74yc3yc75"]
+
+[ext_resource type="FontFile" uid="uid://drjnssbj8rxs4" path="res://Fonts/firestor/Firestor.ttf" id="1_cayip"]
+[ext_resource type="Script" uid="uid://bbig7qgoeglwp" path="res://Scripts/button_quit.gd" id="2_158mb"]
+[ext_resource type="Script" uid="uid://da4diijcuj0v7" path="res://Scripts/button_sp.gd" id="2_wwsa2"]
+[ext_resource type="Script" uid="uid://cob71sdp7iy7w" path="res://Scripts/buttton_mp.gd" id="3_jsrd8"]
+[ext_resource type="FontFile" uid="uid://cgv57wyria53p" path="res://Fonts/DefaultSans-Regular.ttf" id="3_wwsa2"]
+[ext_resource type="Texture2D" uid="uid://c4h5arpsgyaym" path="res://Sprites/fundo1.png" id="5_wwsa2"]
+
+[sub_resource type="Theme" id="Theme_ytr4m"]
+default_font = ExtResource("1_cayip")
+default_font_size = 50
+
+[sub_resource type="Theme" id="Theme_l48gv"]
+default_font = ExtResource("1_cayip")
+default_font_size = 50
+
+[sub_resource type="Theme" id="Theme_4hy44"]
+default_font = ExtResource("1_cayip")
+default_font_size = 150
+
+[sub_resource type="Theme" id="Theme_ecwwl"]
+default_font = ExtResource("3_wwsa2")
+default_font_size = 30
+
+[node name="Menu" type="Node2D"]
+
+[node name="Buttons" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ButtonSP" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 437.0
+offset_right = 361.56656
+offset_bottom = 504.0
+theme = SubResource("Theme_ytr4m")
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.59953415, 0.59252244, 0.05467529, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 0, 1)
+text = "SINGLEPLAYER
+"
+script = ExtResource("2_wwsa2")
+
+[node name="ButttonMP" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 760.0
+offset_top = 437.0
+offset_right = 1018.0
+offset_bottom = 504.0
+theme = SubResource("Theme_l48gv")
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.6, 0.5921569, 0.05490196, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 0, 1)
+text = "MULTIPLAYER"
+script = ExtResource("3_jsrd8")
+
+[node name="ButtonONLINE" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 437.0
+offset_right = 694.0
+offset_bottom = 504.0
+theme = SubResource("Theme_l48gv")
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.6, 0.5921569, 0.05490196, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 0, 1)
+text = "ONLINE"
+
+[node name="ButtonSETTINGS" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 481.0
+offset_top = 546.0
+offset_right = 640.0
+offset_bottom = 613.0
+theme = SubResource("Theme_l48gv")
+theme_override_colors/font_color = Color(1, 0.5019608, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.5019608, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.4805675, 0.29383525, 0.01621573, 1)
+theme_override_colors/font_hover_color = Color(1, 0.5019608, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.5019608, 0, 1)
+text = "SETTINGS"
+
+[node name="ButtonQUIT" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 1063.0
+offset_top = 573.0
+offset_right = 1137.0
+offset_bottom = 640.0
+theme = SubResource("Theme_l48gv")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.69894534, 0.20693311, 0.21099272, 1)
+theme_override_colors/font_hover_color = Color(1, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0, 0, 1)
+text = "QUIT"
+script = ExtResource("2_158mb")
+
+[node name="textos" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="titulo" type="Label" parent="textos"]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 73.0
+offset_right = 939.0
+offset_bottom = 247.0
+theme = SubResource("Theme_4hy44")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8980392)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+text = "ABRACADABRAWL"
+
+[node name="versão" type="Label" parent="textos"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 607.0
+offset_right = 214.0
+offset_bottom = 672.0
+theme = SubResource("Theme_ecwwl")
+text = "v0.01
+"
+
+[node name="Fundo1" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(571.5, 329.5)
+scale = Vector2(38.71875, 21.34375)
+texture = ExtResource("5_wwsa2")
+
+[connection signal="pressed" from="Buttons/ButtonSP" to="Buttons/ButtonSP" method="_on_pressed"]
+[connection signal="pressed" from="Buttons/ButttonMP" to="Buttons/ButttonMP" method="_on_pressed"]
+[connection signal="pressed" from="Buttons/ButtonQUIT" to="Buttons/ButtonQUIT" method="_on_pressed"]
